@@ -4,9 +4,6 @@ A simple and responsive calculator built using **HTML**, **CSS**, and **JavaScri
 
 ## 🚀 Live Demo
 
-> Add your live website link here (GitHub Pages, Netlify, or Vercel)
-
-Example:
 
 ```
 https://lemlemfeleke6-spec.github.io/calculator-app/
